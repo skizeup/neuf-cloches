@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les Neuf Cloches — FPS dark fantasy</title>
+<meta name="description" content="Huit se sont tues. Un FPS solo de dark fantasy médiévale et de folklore, à télécharger sur Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Les Neuf Cloches">
+<meta property="og:description" content="Huit se sont tues. Un FPS solo de dark fantasy médiévale.">
+<meta property="og:url" content="https://skizeup.github.io/neuf-cloches/">
+<meta property="og:image" content="https://skizeup.github.io/neuf-cloches/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="cloche.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="art/col.webp" media="(min-width: 761px)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="bar" aria-label="Sections">
+  <a class="mark" href="#haut"><img src="cloche.svg" alt="" width="22" height="22"> Les Neuf Cloches</a>
+  <div class="links">
+    <a href="#cloches">Les cloches</a>
+    <a href="#gardiens">Les gardiens</a>
+    <a href="#jeu">Le jeu</a>
+    <a class="go" href="#jouer">Télécharger</a>
+  </div>
+</nav>
+
+<header class="hero" id="haut">
+  <picture>
+    <source media="(max-width: 760px)" srcset="art/col-s.webp">
+    <img src="art/col.webp" alt="Un sentier de neige monte vers une maison à la fenêtre allumée ; au loin, une église dans la tourmente." width="1672" height="941">
+  </picture>
+  <canvas id="neige" aria-hidden="true"></canvas>
+  <div class="titre">
+    <h1>Les Neuf Cloches</h1>
+    <p class="sous">Huit se sont tues.</p>
+    <p class="actions">
+      <a class="bouton" href="https://github.com/skizeup/neuf-cloches-builds/releases/latest">Télécharger pour Windows</a>
+    </p>
+    <p class="mention">Gratuit · en cours de développement · version 0.1.0</p>
+  </div>
+</header>
+
+<main>
+
+<section class="recit">
+  <p>Neuf cloches furent fondues du même bronze.<br>Huit furent bénies. La neuvième fut fondue de nuit,<br><em>et nul ne sait qui tient sa corde.</em></p>
+  <p>Depuis que les cloches se sont tues, plus personne ne meurt vraiment.<br>Tu les fais sonner une à une.<br>Il devient de moins en moins sûr que ce soit une bonne idée.</p>
+</section>
+
+<section class="traits">
+  <div>
+    <h3>Un combat lourd</h3>
+    <p>Chaque coup s’annonce. Garde, parade au dernier moment, pas de côté : se précipiter se paie.</p>
+  </div>
+  <div>
+    <h3>Une cloche, un monde</h3>
+    <p>Chaque lieu apporte son arme ou son outil, ses ennemis, son gardien, et sa propre manière de sonner.</p>
+  </div>
+  <div>
+    <h3>Rien n’est expliqué</h3>
+    <p>L’histoire se lit sur les stèles, les avis, les lits vides. Et certaines portes ne se signalent pas.</p>
+  </div>
+</section>
+
+<section id="cloches">
+  <h2>Les cloches</h2>
+  <ol class="cloches">
+    <li><span>I</span><b>L’abbaye</b><small>Une épée, une corde, un orage.</small></li>
+    <li><span>II</span><b>Le hameau noyé</b><small>Il pleut sur les toits, et sous l’eau.</small></li>
+    <li><span>III</span><b>Les Champs Gris</b><small>La paille ne bouge que quand on ne regarde pas.</small></li>
+    <li><span>IV</span><b>Le col de l’Hospice</b><small>La glace garde ceux qu’elle prend.</small></li>
+    <li><span>V</span><b>Les Noces</b><small>Les couples dansent, liés d’un ruban.</small></li>
+    <li><span>VI</span><b>La Fonderie</b><small>Ici, ce qui t’écoute ne voit rien.</small></li>
+    <li><span>VII</span><b>La Maison des veilles</b><small>Au chevet, quelqu’un attend qu’on revienne.</small></li>
+    <li><span>VIII</span><b>Le Dessous du glas</b><small>Frappe les dalles. Certaines répondent.</small></li>
+    <li class="neuvieme"><span>IX</span><b>…</b><small>Priez qu’elle reste muette.</small></li>
+  </ol>
+  <figure class="large">
+    <button class="voir" data-groupe="lieux" data-full="art/dortoir.webp" data-legende="Ils chuchotent face au mur">
+      <img src="art/dortoir-s.webp" srcset="art/dortoir-s.webp 960w, art/dortoir.webp 1672w" sizes="(max-width: 1180px) 94vw, 1100px" alt="Dans un dortoir voûté, des malades écoutent le mur ; l’un d’eux enroule un fil rouge à ses doigts." width="1672" height="941" loading="lazy">
+    </button>
+    <figcaption>Ils chuchotent face au mur.</figcaption>
+  </figure>
+</section>
+
+<section id="gardiens">
+  <h2>Les gardiens</h2>
+  <p class="intro">Chaque cloche en a un.</p>
+  <div class="galerie">
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/carillonneur.webp" data-legende="Le Carillonneur"><img src="art/carillonneur-s.webp" alt="Une haute figure encapuchonnée, la bouche grillagée, couverte de clochettes, une cloche à la main." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>Le Carillonneur</b>Il sonne encore, pour personne.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/mere.webp" data-legende="La Mère Noyée"><img src="art/mere-s.webp" alt="Une femme immense couronnée de cierges, debout dans l’eau sous la pluie, des mains d’enfants dans ses jupes." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>La Mère Noyée</b>Elle garde ce que l’eau lui a laissé.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/gerbe.webp" data-legende="La Dernière Gerbe"><img src="art/gerbe-s.webp" alt="Un géant de paille aux bois de cerf, une cloche enfermée dans sa poitrine d’osier." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>La Dernière Gerbe</b>Celle qu’on laisse debout. Cette année, elle marche.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/prieur.webp" data-legende="Le Prieur gelé"><img src="art/prieur-s.webp" alt="Un prieur pris dans le givre, auréole de fer et crosse à clochette, au milieu de la tourmente." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>Le Prieur gelé</b>Le blanc le prend, puis le rend.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/mariee.webp" data-legende="La Mariée au voile cousu"><img src="art/mariee-s.webp" alt="Une mariée au voile cousu de fil rouge valse avec un habit sans tête." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>La Mariée au voile cousu</b>La noce dure tant qu’un lien tient.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/fondeur.webp" data-legende="Le Maître de coulée"><img src="art/fondeur-s.webp" alt="Un fondeur colossal à pavillons de cuivre verse le métal en fusion dans un moule de cloche." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>Le Maître de coulée</b>Il ne te voit pas. Il t’entend.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/veilleuse.webp" data-legende="La Veilleuse"><img src="art/veilleuse-s.webp" alt="Une garde-malade à cornette ailée, lanterne à la main, entre les lits à rideaux." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>La Veilleuse</b>Personne ne se lève tant qu’elle veille.</figcaption>
+    </figure>
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/fossoyeur.webp" data-legende="Le Fossoyeur"><img src="art/fossoyeur-s.webp" alt="Un vieux fossoyeur à la barbe blanche, un cierge sur le chapeau, des os dans la hotte, appuyé sur sa pelle." width="560" height="840" loading="lazy"></button>
+      <figcaption><b>Le Fossoyeur</b>Il creuse pour des gens qui ne viennent plus.</figcaption>
+    </figure>
+    <figure class="muette">
+      <div class="vide" aria-hidden="true">IX</div>
+      <figcaption><b>…</b>Celui-là, personne ne l’a peint.</figcaption>
+    </figure>
+  </div>
+
+  <div class="croise">
+    <figure>
+      <button class="voir" data-groupe="gardiens" data-full="art/pleureuse.webp" data-legende="Une Pleureuse"><img src="art/pleureuse-s.webp" alt="Une pleureuse voilée, le visage dans les mains, près d’un cierge, devant un mur de crânes." width="560" height="840" loading="lazy"></button>
+    </figure>
+    <div>
+      <h3>Et entre les gardiens</h3>
+      <p>Des sonneurs sans cloche, des loups qu’un homme mène, des noyés, des épouvantails qui attendent que tu détournes les yeux.</p>
+      <p>Et celles qui pleurent sous la cathédrale, sans qu’on sache pour qui.</p>
+    </div>
+  </div>
+</section>
+
+<section id="jeu">
+  <h2>Le jeu</h2>
+  <p class="intro">Les peintures disent l’ambiance, voici les lieux eux-mêmes. Captures sans interface, en rendu « Propre » ; par défaut le jeu ajoute son grain à l’ancienne.</p>
+  <div class="captures">
+    <button class="voir" data-groupe="jeu" data-full="jeu/abbaye.webp" data-legende="La cour de l’abbaye"><img src="jeu/abbaye-s.webp" alt="Capture : la cour de l’abbaye sous la lune, la rosace rouge et deux torches." width="720" height="405" loading="lazy"></button>
+    <button class="voir" data-groupe="jeu" data-full="jeu/bois.webp" data-legende="Le chemin du bois"><img src="jeu/bois-s.webp" alt="Capture : un feu dans les bois, une silhouette à chapeau et un loup aux yeux jaunes." width="720" height="405" loading="lazy"></button>
+    <button class="voir" data-groupe="jeu" data-full="jeu/hameau.webp" data-legende="Le hameau noyé"><img src="jeu/hameau-s.webp" alt="Capture : le hameau inondé sous la pluie et son panneau d’avis." width="720" height="405" loading="lazy"></button>
+    <button class="voir" data-groupe="jeu" data-full="jeu/cloitre.webp" data-legende="Le cloître"><img src="jeu/cloitre-s.webp" alt="Capture : la galerie du cloître éclairée aux torches, quelqu’un au bout." width="720" height="405" loading="lazy"></button>
+    <button class="voir" data-groupe="jeu" data-full="jeu/noces.webp" data-legende="Les Noces"><img src="jeu/noces-s.webp" alt="Capture : la salle de bal, les tables du banquet et les couples." width="720" height="405" loading="lazy"></button>
+    <button class="voir" data-groupe="jeu" data-full="jeu/fonderie.webp" data-legende="La Fonderie"><img src="jeu/fonderie-s.webp" alt="Capture : la halle de la fonderie, grilles rougeoyantes et moules." width="720" height="405" loading="lazy"></button>
+  </div>
+</section>
+
+<section id="jouer">
+  <h2>Jouer</h2>
+  <p class="actions">
+    <a class="bouton" href="https://github.com/skizeup/neuf-cloches-builds/releases/latest">Télécharger pour Windows</a>
+  </p>
+  <p class="mention">Windows 10 ou 11, 64 bits · carte graphique Vulkan ou DirectX 12 · 47 Mo · clavier et souris</p>
+  <ol class="etapes">
+    <li>Sur la page de téléchargement, prends le fichier <code>…-windows.zip</code> (rubrique <i>Assets</i>).</li>
+    <li>Décompresse-le et lance <code>LesNeufCloches.exe</code>.</li>
+    <li>Si Windows affiche « Windows a protégé votre ordinateur » (le jeu n’est pas signé) : <b>Informations complémentaires</b>, puis <b>Exécuter quand même</b>.</li>
+  </ol>
+  <details>
+    <summary>Les touches</summary>
+    <dl class="touches">
+      <dt>ZQSD ou WASD</dt><dd>Se déplacer</dd>
+      <dt>Maj</dt><dd>Courir</dd>
+      <dt>Espace</dt><dd>Pas de côté</dd>
+      <dt>Clic gauche</dt><dd>Frapper, tirer</dd>
+      <dt>Clic droit</dt><dd>Garde, parade, viser</dd>
+      <dt>E</dt><dd>Interagir, lire</dd>
+      <dt>R</dt><dd>Boire une fiole</dd>
+      <dt>F · G</dt><dd>Prier · changer de prière</dd>
+      <dt>Tab · 3</dt><dd>Équipement · grimoire</dd>
+      <dt>F2</dt><dd>Mode photo</dd>
+      <dt>Échap</dt><dd>Pause, options</dd>
+    </dl>
+    <p class="mention">Les touches principales se changent dans les options. Si ça saccade : Options, puis Qualité.</p>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <p><em>Les Neuf Cloches</em> (titre provisoire), fait avec <a href="https://godotengine.org">Godot</a>. Textures CC0 de <a href="https://polyhaven.com">Poly Haven</a>.</p>
+  <p>Les peintures sont des illustrations générées par IA d’après le jeu. Les captures viennent du jeu.</p>
+</footer>
+
+<dialog id="loupe" aria-label="Image en grand">
+  <img alt="">
+  <p></p>
+  <button class="fermer" aria-label="Fermer">×</button>
+  <button class="avant" aria-label="Image précédente">‹</button>
+  <button class="apres" aria-label="Image suivante">›</button>
+</dialog>
+
+<script src="site.js"></script>
+</body>
+</html>
